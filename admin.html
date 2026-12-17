@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin — Get Your Solution</title><link rel="stylesheet" href="/styles.css">
+<style>
+.admin-wrap{max-width:1050px;margin:55px auto;padding:0 20px}.admin-card{background:#fff;border:1px solid #e8e7f1;border-radius:16px;padding:25px;box-shadow:0 12px 35px #17204a0d}.admin-form{max-width:420px}.admin-form label{display:block;font-size:12px;font-weight:700;margin:12px 0}.admin-form input{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin-top:6px}.admin-table{width:100%;border-collapse:collapse;margin-top:20px;font-size:12px}.admin-table th,.admin-table td{text-align:left;padding:12px;border-bottom:1px solid #eee;vertical-align:top}.admin-table th{color:#5e2aa1}.danger{border:0;background:#fff0f3;color:#b32b54;padding:8px 10px;border-radius:8px;cursor:pointer}.muted{color:#6d748b;font-size:12px}.topline{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}.hidden{display:none!important}
+</style></head><body>
+<header class="site-header"><a class="brand" href="/"><span class="brand-mark">✿</span><span><strong>Get Your Solution</strong><small>Administration</small></span></a><a href="/">← Back to website</a></header>
+<main class="admin-wrap">
+  <section id="loginPanel" class="admin-card"><h1>Admin Login</h1><p class="muted">Sign in to view appointment requests.</p>
+    <form id="loginForm" class="admin-form"><label>Username<input name="username" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="button button-primary">Sign in</button><p id="loginMessage" class="form-message"></p></form>
+  </section>
+  <section id="dashboard" class="hidden"><div class="topline"><div><h1>Appointment Requests</h1><p class="muted">Only share access with authorised team members.</p></div><button id="logoutBtn" class="button button-primary">Sign out</button></div>
+    <div class="admin-card"><p id="countText" class="muted"></p><div style="overflow-x:auto"><table class="admin-table"><thead><tr><th>Name</th><th>Contact</th><th>Topic</th><th>Preferred slot</th><th>Received</th><th></th></tr></thead><tbody id="appointmentsBody"></tbody></table></div></div>
+  </section>
+</main><script src="/admin.js" defer></script></body></html>
